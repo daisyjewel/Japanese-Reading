@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24",
+  "items": [
+    {
+      "id": "n5-001",
+      "level": "N5",
+      "title": "朝ごはん",
+      "reading": "あさごはん",
+      "text": "毎朝、七時に起きます。パンとたまごを食べます。",
+      "meaningId": "Setiap pagi saya bangun jam 7. Saya makan roti dan telur.",
+      "meaningEn": "Every morning I wake up at 7. I eat bread and eggs."
+    }
+  ]
+}
